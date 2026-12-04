@@ -18,6 +18,23 @@ from pdf_secure_redactor.pdf.redactor import _insert_text_box, redact_document
 from pdf_secure_redactor.pdf.sanitizer import sanitize_pdf
 
 
+def test_analyzer_handles_a_rectangle_drawn_as_line_segments(tmp_path: Path) -> None:
+    source = tmp_path / "vector-path.pdf"
+    with fitz.open() as document:
+        page = document.new_page(width=400, height=300)
+        page.insert_text((45, 48), "Hidden by a vector path")
+        path = [(40, 35), (105, 35), (170, 35), (170, 53), (40, 53), (40, 35)]
+        page.draw_polyline(path, color=None, fill=(0, 0, 0))
+        document.save(source)
+
+    analysis = analyze_document(source)
+
+    assert any(
+        area.source == "vector" and area.rect == (40, 35, 170, 53)
+        for area in analysis.redaction_areas
+    )
+
+
 def test_analyzer_finds_vector_omissis(covered_pdf: tuple[Path, object, str]) -> None:
     source, _area, _secret = covered_pdf
 

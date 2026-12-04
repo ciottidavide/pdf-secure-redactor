@@ -236,10 +236,10 @@ def _is_rectangular_drawing(drawing: dict[str, Any]) -> bool:
         if not horizontal and not vertical:
             return False
     points = [point for line in lines for point in line]
-    touches_left = any(abs(point.x - bounds.left) <= tolerance for point in points)
-    touches_right = any(abs(point.x - bounds.right) <= tolerance for point in points)
-    touches_top = any(abs(point.y - bounds.top) <= tolerance for point in points)
-    touches_bottom = any(abs(point.y - bounds.bottom) <= tolerance for point in points)
+    touches_left = any(abs(point.x - bounds.x0) <= tolerance for point in points)
+    touches_right = any(abs(point.x - bounds.x1) <= tolerance for point in points)
+    touches_top = any(abs(point.y - bounds.y0) <= tolerance for point in points)
+    touches_bottom = any(abs(point.y - bounds.y1) <= tolerance for point in points)
     return touches_left and touches_right and touches_top and touches_bottom
 
 
