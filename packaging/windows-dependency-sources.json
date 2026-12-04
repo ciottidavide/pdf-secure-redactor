@@ -1,0 +1,67 @@
+[
+  {
+    "file": "lxml-6.1.1.tar.gz",
+    "url": "https://pypi.org/project/lxml/6.1.1/#files",
+    "sha256": "ba96ae44888e0185281e937633a743ea90d5a196c6000f82565ebb0580012d40"
+  },
+  {
+    "file": "mupdf-1.28.2-source.tar.gz",
+    "url": "https://mupdf.com/downloads/archive/mupdf-1.28.2-source.tar.gz",
+    "sha256": "44075a84e329db55b9bef5f342a70fd26d69e48ad1d33cb89d9664581c641156"
+  },
+  {
+    "file": "packaging-26.2.tar.gz",
+    "url": "https://pypi.org/project/packaging/26.2/#files",
+    "sha256": "ff452ff5a3e828ce110190feff1178bb1f2ea2281fa2075aadb987c2fb221661"
+  },
+  {
+    "file": "pikepdf-10.10.0.tar.gz",
+    "url": "https://pypi.org/project/pikepdf/10.10.0/#files",
+    "sha256": "9f134806b2fe608ccb21379a664ddcefeac3f6944100d343b350299d3c69754e"
+  },
+  {
+    "file": "pillow-12.3.0.tar.gz",
+    "url": "https://pypi.org/project/Pillow/12.3.0/#files",
+    "sha256": "3b8182a766685eaa002637e28b4ec8d6b18819a0c71f579bf0dbaa5830297cce"
+  },
+  {
+    "file": "pyinstaller-6.21.0.tar.gz",
+    "url": "https://github.com/pyinstaller/pyinstaller/archive/refs/tags/v6.21.0.tar.gz",
+    "sha256": "9375443f8832cc96103c7206e5b656e9052f27f293f3d45829f68b79b395257b"
+  },
+  {
+    "file": "pyinstaller-hooks-contrib-2026.6.tar.gz",
+    "url": "https://github.com/pyinstaller/pyinstaller-hooks-contrib/archive/refs/tags/v2026.6.tar.gz",
+    "sha256": "6c6fdac86d4a79925f1ba0cda7e12adc6634c5e3753b2bb3785a151ca6dea08d"
+  },
+  {
+    "file": "pymupdf-1.28.2.tar.gz",
+    "url": "https://pypi.org/project/PyMuPDF/1.28.2/#files",
+    "sha256": "5e0be7908a715aa20333caddd73f1d6f01e4cd0c26e869fa2dd0b7f344da2249"
+  },
+  {
+    "file": "pyside-setup-everywhere-src-6.11.1.tar.xz",
+    "url": "https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.11.1-src/pyside-setup-everywhere-src-6.11.1.tar.xz",
+    "sha256": "6ffd9835bb0dd2c56f061d62f1616bb1707cfc0202b80e3165d6be087f3965e2"
+  },
+  {
+    "file": "Python-3.12.10.tgz",
+    "url": "https://www.python.org/ftp/python/3.12.10/Python-3.12.10.tgz",
+    "sha256": "15d9c623abfd2165fe816ea1fb385d6ed8cf3c664661ab357f1782e3036a6dac"
+  },
+  {
+    "file": "qpdf-12.3.2.tar.gz",
+    "url": "https://github.com/qpdf/qpdf/releases/download/v12.3.2/qpdf-12.3.2.tar.gz",
+    "sha256": "6cba2f9f2cd887d905faeb99e0e51a307b217920d1bbf3e9cfbb2e8178a2deda"
+  },
+  {
+    "file": "qtbase-everywhere-src-6.11.1.tar.xz",
+    "url": "https://download.qt.io/official_releases/qt/6.11/6.11.1/submodules/qtbase-everywhere-src-6.11.1.tar.xz",
+    "sha256": "d9594a31228aa23ad6b531719a29b45f0f3989fe6c136d45767ea179f233c1ac"
+  },
+  {
+    "file": "qtsvg-everywhere-src-6.11.1.tar.xz",
+    "url": "https://download.qt.io/official_releases/qt/6.11/6.11.1/submodules/qtsvg-everywhere-src-6.11.1.tar.xz",
+    "sha256": "7f3cf02f4824bf03c2c5859ea6db173bf1482a1daf24e6cdf7bc78cfa26a8a94"
+  }
+]

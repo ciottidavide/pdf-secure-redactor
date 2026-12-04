@@ -1,0 +1,45 @@
+PDF Secure Redactor — Licenze di terze parti / Third-party notices
+
+The application is licensed under GNU AGPL v3. See LICENSE. Individual
+components retain their own licenses.
+
+This product uses Qt under the GNU LGPL v3, including PySide6 Essentials,
+Shiboken6, Qt Core, Qt GUI, Qt Widgets, Qt SVG and Qt platform and image
+plugins. Copyright (C) The Qt Company Ltd. and other contributors.
+You may modify the LGPL libraries and reverse engineer the combined work
+to debug those modifications. The GNU GPL v3 and LGPL v3 texts are included
+in the portable bundle and under packaging/licenses in the source archive.
+See the Windows release section in README.md for rebuilding the application
+with a modified, interface-compatible version of these libraries.
+
+Python — PSF-2.0 and historical notices
+https://www.python.org/downloads/release/python-31210/
+
+PyMuPDF and MuPDF — AGPL-3.0
+Copyright (C) Artifex Software, Inc. and contributors.
+https://github.com/pymupdf/PyMuPDF/releases/tag/1.28.2
+
+pikepdf — MPL-2.0
+The source for the pikepdf executable form is in pikepdf-10.10.0.tar.gz
+in the dependency source archive distributed with the Windows executable.
+https://github.com/pikepdf/pikepdf/tree/v10.10.0
+
+qpdf — Apache-2.0
+https://github.com/qpdf/qpdf/releases/tag/v12.3.2
+
+Pillow — MIT-CMU
+https://github.com/python-pillow/Pillow/tree/12.3.0
+
+lxml — BSD-3-Clause, with notices for libxml2, libxslt and other components
+https://github.com/lxml/lxml/tree/lxml-6.1.1
+
+packaging — Apache-2.0 or BSD-2-Clause
+https://github.com/pypa/packaging/tree/26.2
+
+The pikepdf wheel notices also identify the terms for the Microsoft Visual C++
+Runtime files included in the Windows build.
+
+For the corresponding source, obtain PDFSecureRedactor-source.zip and
+PDFSecureRedactor-dependency-sources.zip alongside the Windows executable
+from the same release. The source archive includes the build scripts,
+locked dependencies and instructions for rebuilding the portable.

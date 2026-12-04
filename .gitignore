@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Test, copertura e lint
+.pytest_cache/
+pytest-sandbox-tmp
+.coverage
+htmlcov/
+.ruff_cache/
+
+# Configurazione e strumenti locali
+/.*/
+!/.github/
+.env
+
+# Output di build e file di lavoro
+build/
+dist/
+tmp/
+output/
+*.log
